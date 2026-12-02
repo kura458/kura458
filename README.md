@@ -122,6 +122,18 @@
   </ul>
   <p><a href="https://kura-lemma-portfolio.vercel.app/">Visit live portfolio</a> · <a href="https://kura-lemma-portfolio.vercel.app/cv.html">View CV</a> · <a href="https://github.com/kura458/kura-lemma-portfolio">Source code</a></p>
   <hr />
+  <h3>🧪 freeCodeCamp Database & Programming Projects</h3>
+  <p>A collection of hands-on freeCodeCamp projects demonstrating shell scripting, JavaScript, and relational database skills.</p>
+  <h4>⚛️ <a href="https://github.com/kura458/periodic_table">Periodic Table Database</a></h4>
+  <p><strong>Shell</strong> · A command-line periodic table project that uses shell scripting to work with element data.</p>
+  <h4>🏆 <a href="https://github.com/kura458/world-cup-database">World Cup Database</a></h4>
+  <p><strong>JavaScript</strong> · A freeCodeCamp project focused on working with World Cup tournament data and a relational database.</p>
+  <h4>💇 <a href="https://github.com/kura458/salon-appointment-scheduler">Salon Appointment Scheduler</a></h4>
+  <p><strong>JavaScript</strong> · A freeCodeCamp command-line appointment scheduling project for managing salon customers and services.</p>
+  <h4>🌌 <a href="https://github.com/kura458/celestial-bodies-database">Celestial Bodies Database</a></h4>
+  <p><strong>PostgreSQL</strong> · A freeCodeCamp relational database project modeling celestial bodies and their relationships.</p>
+  <p><a href="https://github.com/kura458/periodic_table">Periodic Table</a> · <a href="https://github.com/kura458/world-cup-database">World Cup Database</a> · <a href="https://github.com/kura458/salon-appointment-scheduler">Salon Scheduler</a> · <a href="https://github.com/kura458/celestial-bodies-database">Celestial Bodies Database</a></p>
+  <hr />
   <h3>🤖 <a href="https://github.com/kura458/Model-based-AI">Smartwatch Step Counter — Model-Based AI</a></h3>
   <p>A Python simulation of a model-based agent that estimates steps and walking distance using simulated motion data and stride-length calibration.</p>
   <ul>
