@@ -2,7 +2,7 @@
 
 **Software Engineering Student at Debre Berhan University | Aspiring Full-Stack Developer**
 
-I enjoy building practical software, learning new technologies, and solving real-world problems through application development. My work includes web applications, REST APIs, database-driven systems, Android interfaces, and collaborative academic projects.
+I am a fourth-year Software Engineering student interested in building useful, reliable applications. My academic and personal work has introduced me to frontend development, backend APIs, relational databases, Android development, and Python-based AI coursework.
 
 <p align="left">
   <a href="https://kura-lemma-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -11,84 +11,87 @@ I enjoy building practical software, learning new technologies, and solving real
   <a href="mailto:kuralemma49@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## About Me
+## Education
 
-- 🎓 B.Sc. Software Engineering student at **Debre Berhan University (DBU), Ethiopia**.
-- 💻 Interested in full-stack development, backend engineering, and database-driven applications.
-- 🌱 Continuously improving my skills through coursework, team projects, and personal practice.
-- 🤝 Open to software engineering internships, collaboration, and learning opportunities.
+- **Debre Berhan University (DBU), Ethiopia**
+- B.Sc. in Software Engineering
+- Expected graduation: **2020 E.C. (2027/2028 G.C.)**
+- Relevant areas: programming and OOP, data structures and algorithms, database systems, artificial intelligence, software design, and mobile application development.
 
 ## Technical Skills
 
-**Frontend:** HTML5, CSS3, JavaScript, React, Next.js, Tailwind CSS
+| Area | Technologies |
+|---|---|
+| Programming | Java, JavaScript, Python, PHP, C++, Kotlin |
+| Frontend | HTML5, CSS3, React, Next.js, Tailwind CSS, responsive design |
+| Backend | Spring Boot, Node.js, Express.js, Laravel, REST APIs |
+| Databases | PostgreSQL, MySQL, SQL Server, MariaDB, SQL |
+| Mobile | Android development with Java and Kotlin, XML layouts |
+| Tools | Git, GitHub, Postman, Android Studio, VS Code, Jupyter Notebook, Docker |
 
-**Backend:** Java, Spring Boot, PHP, Laravel, Node.js, REST APIs
-
-**Databases:** PostgreSQL, MySQL, SQL Server
-
-**Programming & Mobile:** Python, Kotlin, Java, Android development
-
-**Tools:** Git, GitHub, VS Code, Android Studio, Postman, Docker
-
-*This list includes technologies I have used in projects as well as technologies I am actively learning.*
+*Skills include technologies used in coursework and projects, as well as technologies I am actively developing.*
 
 ## Featured Projects
 
-### 1. [JobSphere — Job Portal Backend](https://github.com/kura458/Jobsphere)
-A Spring Boot backend for a job portal, with code organized around job seekers, employers, job listings, applications, profile management, and administration.
+### 1. Final-Year Project Management System (FYPMS)
+**Next.js, React, TypeScript, Express.js, Prisma, PostgreSQL**
 
-- Java 21, Spring Boot, Spring Security, Spring Data JPA
-- PostgreSQL, Flyway, JWT, OAuth2, and OpenAPI
-- Authentication, profiles, job management, and employer workflows
+Academic team project for managing university final-year project activities. Work includes a modern frontend/backend architecture and modules for identity and access management, academic administration, and project-title management. The project also involves relational database integration, API-based functionality, planning, and implementation.
 
-### 2. [Etworks — Job Portal](https://github.com/kura458/Etworks)
-A collaborative job-portal application with a React frontend and a separate Spring Boot backend.
+### 2. [JobSphere — Job Portal Backend](https://github.com/kura458/Jobsphere)
+**Java 21, Spring Boot, PostgreSQL, Spring Security, JWT, Flyway**
 
-- Role-based workflows for job seekers, employers, and administrators
-- Job listings, applications, profiles, CV tools, and notifications
-- [Frontend repository](https://github.com/kura458/Etworks) · [Backend API](https://github.com/kura458/EtworksBackend)
+Backend application for a job portal, covering job seeker, employer, job listing, application, profile, and administration workflows.
 
-### 3. [Tewahedo Connect — Church Administration & Finance](https://github.com/kura458/ORTHODOXAPP2)
-A team project focused on supporting financial management, administration, and transparency workflows for the Ethiopian Orthodox Tewahedo Church.
+### 3. [Etworks — Job Portal](https://github.com/kura458/Etworks)
+**React, Vite, Java, Spring Boot, PostgreSQL**
 
-- Authentication, role-based access, and security planning
-- Financial records, reporting, and audit-focused project documentation
-- Architecture, setup, security, and testing documents in the repository
+Collaborative academic job-portal project with a React frontend and a separate backend. Includes job seeker and employer workflows, listings, applications, and profiles. See the [frontend](https://github.com/kura458/Etworks) and [backend API](https://github.com/kura458/EtworksBackend).
 
-### 4. [HASERI — Local Services Marketplace](https://github.com/kura458/Real_haseri_pro)
-A team full-stack marketplace concept designed to help people discover local service providers and connect with them.
+### 4. [Tewahedo Connect — Church Administration & Finance](https://github.com/kura458/ORTHODOXAPP2)
+**Android, Kotlin, backend and database technologies**
 
-- Customer and service-provider workflows
-- Service discovery, reviews, and administration
-- Next.js, Laravel, and PostgreSQL
+Academic team project exploring digital financial management, administration, transparency, and reporting workflows for the Ethiopian Orthodox Tewahedo Church. The repository includes project architecture, security, setup, and testing documentation.
 
-### 5. [Product Management Desktop Application](https://github.com/kura458/Databese.Desktop)
-A Windows desktop product-management application using a three-part architecture.
+### 5. [HASERI — Local Services Marketplace](https://github.com/kura458/Real_haseri_pro)
+**Next.js, Laravel, PostgreSQL**
 
-- C# Windows Forms desktop client
-- ASP.NET Core Web API and Entity Framework Core
-- SQL Server, authentication, and product CRUD operations
+Collaborative full-stack marketplace concept connecting customers with local service providers. Covers customer/provider workflows, service discovery, reviews, and administration.
 
-### 6. [ZayRide Passenger — UI/UX Redesign](https://github.com/kura458/ZayRide-UX-Redesign)
-An academic Android UI/UX redesign concept for a passenger ride-booking experience.
+### 6. [AI Search Algorithm Implementations](https://github.com/kura458/AI-Search-Algorithm-Implementations)
+**Python**
 
-- Redesigned welcome, home, and ride-selection screens
-- Android Studio, Java, and XML layouts
-- Includes design critique and proposal documentation
+Learning project implementing classical search algorithms, including BFS, DFS, Uniform Cost Search, Greedy Best-First Search, and A*.
+
+### 7. [ZayRide Passenger — UI/UX Redesign](https://github.com/kura458/ZayRide-UX-Redesign)
+**Android, Java, XML**
+
+Academic Android interface redesign concept for passenger ride-booking screens and user experience flows.
 
 ### More Projects
 
-- [AI Search Algorithm Implementations](https://github.com/kura458/AI-Search-Algorithm-Implementations) — Python implementations of BFS, DFS, UCS, Greedy Best-First, A*, and other graph-search strategies.
+- [Product Management Desktop Application](https://github.com/kura458/Databese.Desktop) — C# Windows Forms, ASP.NET Core Web API, Entity Framework Core, and SQL Server.
 - [Smartwatch Step Counter — Model-Based AI](https://github.com/kura458/Model-based-AI) — Python simulation of step estimation and walking-distance calculation.
-- [Developer Portfolio](https://kura-lemma-portfolio.vercel.app/) — My portfolio, projects, education, and CV.
+
+## Certifications
+
+- [freeCodeCamp — Responsive Web Design Developer Certification (2026)](https://freecodecamp.org/certification/fcc-4ed6f5c5-95d3-4515-95dc-54cf39d01667/responsive-web-design-v9)
+- [Udacity — Programming Fundamentals Nanodegree (2024)](https://www.udacity.com/certificate/e/8d32fff4-a4fb-11ef-ab6b-1b7f81803e88)
+- [Udacity — Android Developer Fundamentals Nanodegree (2026)](https://www.udacity.com/certificate/e/0f9ce51a-ea5d-11f1-a9b8-5fb37d1ad144)
+- [Udacity — Artificial Intelligence Fundamentals Nanodegree (2026)](https://www.udacity.com/certificate/e/a85a6e9a-ea57-11f1-b342-5386a2f91b27)
+- [Udacity Global Chapters — Ethiopia AI Fundamentals (2026)](https://www.udacity.com/certificate/lp/c4101e43-7a8d-4568-8559-ac546439c4ab)
+- [Udacity — Data Science Fundamentals Nanodegree (2026)](https://www.udacity.com/certificate/e/224df6b6-ea5f-11f1-b6cf-e798255701d0)
+- [Udacity Global Chapters — Ethiopia Data Fundamentals (2026)](https://www.udacity.com/certificate/lp/b5977459-5304-43e7-bde5-25e8a9e98a9d)
+- [Udacity Global Chapters — Ethiopia Android Fundamentals (2026)](https://www.udacity.com/certificate/lp/61f66629-6ffd-4571-a8d0-c08f3bf910b1)
+- e-SHE, Ministry of Education — short courses in online learning, academic integrity, online safety, time management, and study skills (2024).
 
 ## Current Learning Focus
 
-- Building reliable frontend and backend applications.
-- Designing relational databases and integrating them with REST APIs.
-- Improving software architecture, authentication, and application security.
-- Practicing testing, debugging, Git collaboration, and project documentation.
-- Learning Docker and improving deployment workflows.
+- Strengthening JavaScript and React development.
+- Improving full-stack application development and REST API integration.
+- Building backend services and improving database design and SQL.
+- Learning application security, testing, debugging, and deployment practices.
+- Developing practical knowledge of artificial intelligence.
 
 ## Connect With Me
 
