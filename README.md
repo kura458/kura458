@@ -39,7 +39,8 @@ My academic, collaborative, and personal projects have given me practical exposu
 
 *Technologies I have used in coursework and projects, or am actively developing.*
 
-**Languages**
+![Languages](https://img.shields.io/badge/LANGUAGES-4F46E5?style=for-the-badge&logo=codeforces&logoColor=white)
+
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white "Java — Object-oriented programming language used to build applications, backend services, and Android software.")
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black "JavaScript — Programming language that adds interactivity and dynamic behavior to websites and web applications.")
@@ -48,7 +49,8 @@ My academic, collaborative, and personal projects have given me practical exposu
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white "C++ — Compiled, high-performance programming language used for systems and performance-focused software.")
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white "Kotlin — Modern JVM language widely used for Android application development.")
 
-**Frontend**
+![Frontend](https://img.shields.io/badge/FRONTEND-0891B2?style=for-the-badge&logo=react&logoColor=white)
+
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white "HTML5 — Markup standard used to structure web pages with semantic elements and accessible content.")
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white "CSS3 — Styles web pages, including colors, spacing, responsive layouts, and animations.")
@@ -56,7 +58,8 @@ My academic, collaborative, and personal projects have given me practical exposu
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white "Next.js — React framework for building full-stack web applications with routing and server-side features.")
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white "Tailwind CSS — Utility-first CSS framework for styling responsive interfaces directly in markup.")
 
-**Backend, Databases & Tools**
+![Backend, Databases & Tools](https://img.shields.io/badge/BACKEND%20%26%20DATABASES-16845B?style=for-the-badge&logo=serverfault&logoColor=white)
+
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white "Spring Boot — Java framework for creating standalone backend applications and REST APIs.")
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white "Node.js — JavaScript runtime that lets developers build server-side applications and tools.")
