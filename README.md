@@ -1,106 +1,198 @@
+<!-- PROFILE HEADER -->
+<div align="center">
+
 # Kura Lemma
 
-**Software Engineering Student at Debre Berhan University | Aspiring Full-Stack Developer**
+### Software Engineering Student · Aspiring Full-Stack Developer
 
-I am a fourth-year Software Engineering student interested in building useful, reliable applications. My academic and personal work has introduced me to frontend development, backend APIs, relational databases, Android development, and Python-based AI coursework.
+*Learning by building practical software, exploring new technologies, and improving one project at a time.*
 
-<p align="left">
-  <a href="https://kura-lemma-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://kura-lemma-portfolio.vercel.app/cv.html"><img src="https://img.shields.io/badge/CV-View-00A86B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
-  <a href="https://www.linkedin.com/in/kura-lemma/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kuralemma49@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="https://kura-lemma-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Work-17324D?style=for-the-badge" alt="Portfolio">
+</a>
+<a href="https://kura-lemma-portfolio.vercel.app/cv.html">
+  <img src="https://img.shields.io/badge/📄_Resume-View_CV-187C80?style=for-the-badge" alt="CV">
+</a>
+<a href="https://www.linkedin.com/in/kura-lemma/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:kuralemma49@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
 
-## Education
+</div>
 
-- **Debre Berhan University (DBU), Ethiopia**
-- B.Sc. in Software Engineering
-- Expected graduation: **2020 E.C. (2027/2028 G.C.)**
-- Relevant areas: programming and OOP, data structures and algorithms, database systems, artificial intelligence, software design, and mobile application development.
+---
 
-## Technical Skills
+## 👋 About Me
 
-| Area | Technologies |
-|---|---|
-| Programming | Java, JavaScript, Python, PHP, C++, Kotlin |
-| Frontend | HTML5, CSS3, React, Next.js, Tailwind CSS, responsive design |
-| Backend | Spring Boot, Node.js, Express.js, Laravel, REST APIs |
-| Databases | PostgreSQL, MySQL, SQL Server, MariaDB, SQL |
-| Mobile | Android development with Java and Kotlin, XML layouts |
-| Tools | Git, GitHub, Postman, Android Studio, VS Code, Jupyter Notebook, Docker |
+I’m a **fourth-year Software Engineering student at Debre Berhan University, Ethiopia**, interested in designing and developing useful, reliable applications.
 
-*Skills include technologies used in coursework and projects, as well as technologies I am actively developing.*
+My academic, collaborative, and personal projects have given me practical exposure to **frontend development, backend APIs, relational databases, Android development, and Python-based AI coursework**. I enjoy understanding how applications work across the stack and continuously strengthening my development skills.
 
-## Featured Projects
+- 🎓 **Education:** B.Sc. Software Engineering — Debre Berhan University
+- 📍 **Location:** Ethiopia
+- 💡 **Interests:** Full-stack development, backend engineering, databases, and AI
+- 🎯 **Goal:** Grow into a capable software developer by building, testing, and improving real applications
 
-### 1. Final-Year Project Management System (FYPMS)
-**Next.js, React, TypeScript, Express.js, Prisma, PostgreSQL**
+## 🧰 Tech Stack
 
-Academic team project for managing university final-year project activities. Work includes a modern frontend/backend architecture and modules for identity and access management, academic administration, and project-title management. The project also involves relational database integration, API-based functionality, planning, and implementation.
+*Technologies I have used in coursework and projects, or am actively developing.*
 
-### 2. [JobSphere — Job Portal Backend](https://github.com/kura458/Jobsphere)
-**Java 21, Spring Boot, PostgreSQL, Spring Security, JWT, Flyway**
+**Languages**
 
-Backend application for a job portal, covering job seeker, employer, job listing, application, profile, and administration workflows.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-### 3. [Etworks — Job Portal](https://github.com/kura458/Etworks)
-**React, Vite, Java, Spring Boot, PostgreSQL**
+**Frontend**
 
-Collaborative academic job-portal project with a React frontend and a separate backend. Includes job seeker and employer workflows, listings, applications, and profiles. See the [frontend](https://github.com/kura458/Etworks) and [backend API](https://github.com/kura458/EtworksBackend).
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### 4. [Tewahedo Connect — Church Administration & Finance](https://github.com/kura458/ORTHODOXAPP2)
-**Android, Kotlin, backend and database technologies**
+**Backend, Databases & Tools**
 
-Academic team project exploring digital financial management, administration, transparency, and reporting workflows for the Ethiopian Orthodox Tewahedo Church. The repository includes project architecture, security, setup, and testing documentation.
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-### 5. [HASERI — Local Services Marketplace](https://github.com/kura458/Real_haseri_pro)
-**Next.js, Laravel, PostgreSQL**
+## 🚀 Featured Projects
 
-Collaborative full-stack marketplace concept connecting customers with local service providers. Covers customer/provider workflows, service discovery, reviews, and administration.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 6. [AI Search Algorithm Implementations](https://github.com/kura458/AI-Search-Algorithm-Implementations)
+### 🎓 Final-Year Project Management System
+
+**Next.js · React · TypeScript · Express · Prisma · PostgreSQL**
+
+Academic team project for managing university final-year project activities. Includes work on identity and access management, academic administration, and project-title management.
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 <a href="https://github.com/kura458/Jobsphere">JobSphere — Job Portal Backend</a>
+
+**Java 21 · Spring Boot · PostgreSQL · JWT · Flyway**
+
+Backend project exploring REST APIs and workflows for job seekers, employers, job listings, applications, profiles, and administration.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 <a href="https://github.com/kura458/Etworks">Etworks — Job Portal</a>
+
+**React · Vite · Java · Spring Boot · PostgreSQL**
+
+Collaborative academic project with a frontend and separate backend for job seeker and employer workflows. [Backend repository](https://github.com/kura458/EtworksBackend).
+
+</td>
+<td width="50%" valign="top">
+
+### ⛪ <a href="https://github.com/kura458/ORTHODOXAPP2">Tewahedo Connect</a>
+
+**Android · Kotlin · Backend & Database**
+
+Academic team project exploring church administration, financial records, transparency, reporting, and role-based access workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 <a href="https://github.com/kura458/AI-Search-Algorithm-Implementations">AI Search Algorithms</a>
+
 **Python**
 
-Learning project implementing classical search algorithms, including BFS, DFS, Uniform Cost Search, Greedy Best-First Search, and A*.
+Implementations and practice with BFS, DFS, Uniform Cost Search, Greedy Best-First Search, and A* search.
 
-### 7. [ZayRide Passenger — UI/UX Redesign](https://github.com/kura458/ZayRide-UX-Redesign)
-**Android, Java, XML**
+</td>
+<td width="50%" valign="top">
 
-Academic Android interface redesign concept for passenger ride-booking screens and user experience flows.
+### 🚕 <a href="https://github.com/kura458/ZayRide-UX-Redesign">ZayRide Passenger UI/UX</a>
 
-### More Projects
+**Android · Java · XML**
 
-- [Product Management Desktop Application](https://github.com/kura458/Databese.Desktop) — C# Windows Forms, ASP.NET Core Web API, Entity Framework Core, and SQL Server.
-- [Smartwatch Step Counter — Model-Based AI](https://github.com/kura458/Model-based-AI) — Python simulation of step estimation and walking-distance calculation.
+Academic mobile interface redesign concept focused on passenger ride-booking screens and user experience.
 
-## Certifications
+</td>
+</tr>
+</table>
 
+<details>
+<summary><strong>More projects</strong></summary>
+
+- [HASERI — Local Services Marketplace](https://github.com/kura458/Real_haseri_pro) — Next.js, Laravel, PostgreSQL.
+- [Product Management Desktop Application](https://github.com/kura458/Databese.Desktop) — C# Windows Forms, ASP.NET Core Web API, EF Core, SQL Server.
+- [Smartwatch Step Counter — Model-Based AI](https://github.com/kura458/Model-based-AI) — Python simulation for step estimation and walking-distance calculation.
+
+</details>
+
+## 🏅 Certifications
+
+<details open>
+<summary><strong>View certificate verification links</strong></summary>
+
+**Web Development**
 - [freeCodeCamp — Responsive Web Design Developer Certification (2026)](https://freecodecamp.org/certification/fcc-4ed6f5c5-95d3-4515-95dc-54cf39d01667/responsive-web-design-v9)
+
+**Programming & Mobile Development**
 - [Udacity — Programming Fundamentals Nanodegree (2024)](https://www.udacity.com/certificate/e/8d32fff4-a4fb-11ef-ab6b-1b7f81803e88)
 - [Udacity — Android Developer Fundamentals Nanodegree (2026)](https://www.udacity.com/certificate/e/0f9ce51a-ea5d-11f1-a9b8-5fb37d1ad144)
+- [Udacity Global Chapters — Ethiopia Android Fundamentals (2026)](https://www.udacity.com/certificate/lp/61f66629-6ffd-4571-a8d0-c08f3bf910b1)
+
+**Artificial Intelligence & Data**
 - [Udacity — Artificial Intelligence Fundamentals Nanodegree (2026)](https://www.udacity.com/certificate/e/a85a6e9a-ea57-11f1-b342-5386a2f91b27)
 - [Udacity Global Chapters — Ethiopia AI Fundamentals (2026)](https://www.udacity.com/certificate/lp/c4101e43-7a8d-4568-8559-ac546439c4ab)
 - [Udacity — Data Science Fundamentals Nanodegree (2026)](https://www.udacity.com/certificate/e/224df6b6-ea5f-11f1-b6cf-e798255701d0)
 - [Udacity Global Chapters — Ethiopia Data Fundamentals (2026)](https://www.udacity.com/certificate/lp/b5977459-5304-43e7-bde5-25e8a9e98a9d)
-- [Udacity Global Chapters — Ethiopia Android Fundamentals (2026)](https://www.udacity.com/certificate/lp/61f66629-6ffd-4571-a8d0-c08f3bf910b1)
+
+**Additional Learning**
 - e-SHE, Ministry of Education — short courses in online learning, academic integrity, online safety, time management, and study skills (2024).
 
-## Current Learning Focus
+</details>
 
-- Strengthening JavaScript and React development.
-- Improving full-stack application development and REST API integration.
-- Building backend services and improving database design and SQL.
-- Learning application security, testing, debugging, and deployment practices.
+## 📚 Currently Learning
+
+- Improving JavaScript and React development.
+- Building full-stack applications and REST APIs.
+- Strengthening backend development and relational database design.
+- Improving application security, testing, debugging, and deployment.
 - Developing practical knowledge of artificial intelligence.
 
-## Connect With Me
+## 🤝 Let's Connect
 
-- **Portfolio:** https://kura-lemma-portfolio.vercel.app/
-- **GitHub:** https://github.com/kura458
-- **LinkedIn:** https://www.linkedin.com/in/kura-lemma/
-- **Email:** kuralemma49@gmail.com
-- **Telegram:** https://t.me/Libelayskal
+<div align="center">
+
+<a href="https://kura-lemma-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-17324D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/kura-lemma/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:kuralemma49@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://t.me/Libelayskal"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+
+**Open to learning opportunities, collaboration, and practical software-development experiences.**
+
+</div>
 
 ---
 
-<p align="center"><strong>Learn. Build. Improve. Repeat. 🚀</strong></p>
+<div align="center">
+
+*“Learn. Build. Improve. Repeat.”* 🚀
+
+</div>
